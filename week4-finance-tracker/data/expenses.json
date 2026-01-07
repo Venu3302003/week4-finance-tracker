@@ -1,0 +1,26 @@
+[
+    {
+        "amount": 4000.0,
+        "category": "food",
+        "description": "good food",
+        "date": "2026-01-07"
+    },
+    {
+        "amount": 3000.0,
+        "category": "food",
+        "description": "tiffince,lunch",
+        "date": "2026-01-07"
+    },
+    {
+        "amount": 4000.0,
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-01-07"
+    },
+    {
+        "amount": 5000.0,
+        "category": "cloths",
+        "description": "pants and t-shirts",
+        "date": "2026-01-07"
+    }
+]
